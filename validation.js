@@ -1,5 +1,5 @@
 // Варіант 3: «Студентські проєкти». Правило валідації: назва 5–80 символів після trim.
-export const MIN_LENGTH = 5;
+export const MIN_LENGTH = 6;
 export const MAX_LENGTH = 80;
 
 export function normalizeTitle(value) {
