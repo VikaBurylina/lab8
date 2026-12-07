@@ -1,0 +1,26 @@
+{
+  "name": "web-testing-lab",
+  "version": "1.0.0",
+  "description": "ЛР8 варіант 3: Студентські проєкти — тестування веб-додатків",
+  "main": "app.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "start": "node server.js",
+    "test:e2e": "playwright test"
+  },
+  "keywords": [],
+  "author": "Віка Буриліна",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "supertest": "^7.3.2",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Облік студентських проєктів: додавання, перегляд і завершення">
+  <title>Студентські проєкти</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <h1>Студентські проєкти</h1>
+    <form id="form" novalidate>
+      <label for="title">Назва проєкту</label>
+      <input id="title" name="title" autocomplete="off" aria-describedby="hint">
+      <p id="hint" class="hint">Від 5 до 80 символів.</p>
+      <button type="submit">Додати</button>
+    </form>
+    <p id="status" role="status"></p>
+    <ul id="projects"></ul>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
